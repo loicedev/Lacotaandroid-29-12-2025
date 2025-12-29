@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "422712993887",
+    "project_id": "la-cota-1dd47",
+    "storage_bucket": "la-cota-1dd47.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:422712993887:android:a7e1c94e62027c7e2053ea",
+        "android_client_info": {
+          "package_name": "com.anonymous.LaCotaMobile"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "422712993887-hsh6q7ogl426lghldmq7ms3tk32grlj8.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.anonymous.LaCotaMobile",
+            "certificate_hash": "1ba70b8a5b1465808bed2575d802a5a86708585b"
+          }
+        },
+        {
+          "client_id": "422712993887-rcgoov4nu60mvfd3gpntf9obdssrugb4.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAZTgRyt7zkjL7GS8066FyYF_LDbq8kOjo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "422712993887-rcgoov4nu60mvfd3gpntf9obdssrugb4.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "422712993887-iv77hac74hee86ggtvqa5kdig41ah42v.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.anonymous.LaCotaMobile"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

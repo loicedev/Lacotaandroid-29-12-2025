@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "LaCotaMobile",
+    "slug": "LaCotaMobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "lacota",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.anonymous.LaCotaMobile"
+    },
+    "android": {
+      "package": "com.anonymous.LaCotaMobile",
+      "googleServicesFile": "./google-services.json",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      }
+    },
+    "plugins": [
+      "@react-native-firebase/app",
+      "@react-native-community/datetimepicker",
+      "expo-build-properties"
+    ]
+  }
+}
